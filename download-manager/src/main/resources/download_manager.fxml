@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.Priority?>
+<?import javafx.scene.control.ToggleButton?>
+
+<VBox fx:id="rootVBox" alignment="TOP_CENTER" spacing="20" prefHeight="650.0" prefWidth="850.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.PIDM.Controller">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+
+    <HBox alignment="CENTER_RIGHT" spacing="10" VBox.vgrow="NEVER">
+        <ToggleButton fx:id="themeToggleButton" text="Switch to Dark Mode" styleClass="theme-toggle-button" />
+    </HBox>
+
+    <Label text="Enter URL to Download:" styleClass="header-label" />
+    <HBox alignment="CENTER" spacing="10">
+        <TextField fx:id="urlTextField" HBox.hgrow="ALWAYS" promptText="e.g., https://example.com/large_file.zip" styleClass="url-text-field" />
+        <Button fx:id="downloadButton" onAction="#handleDownloadButton" text="Download" styleClass="download-button" />
+    </HBox>
+
+    <Label text="Active Downloads:" styleClass="header-label" />
+    <!-- Ensuring ScrollPane will expand to fill available space -->
+    <ScrollPane fitToWidth="true" VBox.vgrow="ALWAYS" styleClass="downloads-scroll-pane">
+        <content>
+            <!-- Content will expand to fill ScrollPane width -->
+            <VBox fx:id="downloadsVBox" spacing="15" alignment="TOP_CENTER" styleClass="downloads-vbox">
+                <padding>
+                    <Insets top="5.0" right="5.0" bottom="5.0" left="5.0" />
+                </padding>
+            </VBox>
+        </content>
+    </ScrollPane>
+</VBox>

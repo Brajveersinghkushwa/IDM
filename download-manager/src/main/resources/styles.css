@@ -1,0 +1,376 @@
+/* Base root styles */
+.root {
+    -fx-font-family: "Segoe UI", "Roboto", "Open Sans", sans-serif;
+    -fx-background-color: #f9fafb;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+/* ===== MODERN LIGHT MODE ===== */
+.light-mode {
+    -fx-background-color: #f9fafb;
+}
+
+.light-mode .header-label {
+    -fx-text-fill: #1f2937;
+}
+
+.light-mode .url-text-field {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e5e7eb;
+    -fx-text-fill: #4b5563;
+}
+
+.light-mode .url-text-field:focused {
+    -fx-border-color: #3b82f6;
+    -fx-effect: dropshadow(gaussian, rgba(59, 130, 246, 0.15), 4, 0, 0, 0);
+}
+
+.light-mode .download-button {
+    -fx-background-color: #3b82f6;
+    -fx-text-fill: white;
+}
+
+.light-mode .download-button:hover {
+    -fx-background-color: #2563eb;
+}
+
+.light-mode .download-button:pressed {
+    -fx-background-color: #1d4ed8;
+}
+
+.light-mode .download-item {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #f3f4f6;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.05), 10, 0, 0, 2);
+}
+
+.light-mode .download-item-label {
+    -fx-text-fill: #1f2937;
+}
+
+.light-mode .download-item-status {
+    -fx-text-fill: #6b7280;
+}
+
+.light-mode .download-item-info {
+    -fx-text-fill: #9ca3af;
+}
+
+.light-mode .download-progress-bar .track {
+    -fx-background-color: #e5e7eb;
+}
+
+.light-mode .download-progress-bar .bar {
+    -fx-background-color: linear-gradient(to right, #3b82f6, #2563eb);
+}
+
+.light-mode .cancel-button {
+    -fx-background-color: #ef4444;
+    -fx-text-fill: white;
+}
+
+.light-mode .cancel-button:hover {
+    -fx-background-color: #dc2626;
+}
+
+.light-mode .cancel-button:pressed {
+    -fx-background-color: #b91c1c;
+}
+
+.light-mode .delete-button {
+    -fx-background-color: #f97316;
+    -fx-text-fill: white;
+}
+
+.light-mode .delete-button:hover {
+    -fx-background-color: #ea580c;
+}
+
+.light-mode .delete-button:pressed {
+    -fx-background-color: #c2410c;
+}
+
+.light-mode .downloads-scroll-pane {
+    -fx-background-color: transparent;
+    -fx-border-color: #e5e7eb;
+}
+
+.light-mode .downloads-scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.light-mode .theme-toggle-button {
+    -fx-background-color: #e5e7eb;
+    -fx-text-fill: #4b5563;
+}
+
+.light-mode .theme-toggle-button:hover {
+    -fx-background-color: #d1d5db;
+}
+
+.light-mode .theme-toggle-button:selected {
+    -fx-background-color: #4b5563;
+    -fx-text-fill: white;
+}
+
+/* ===== MODERN DARK MODE ===== */
+.dark-mode {
+    -fx-background-color: #111827;
+}
+
+.dark-mode .header-label {
+    -fx-text-fill: #f9fafb;
+}
+
+.dark-mode .url-text-field {
+    -fx-background-color: #1f2937;
+    -fx-border-color: #374151;
+    -fx-text-fill: #e5e7eb;
+}
+
+.dark-mode .url-text-field:focused {
+    -fx-border-color: #3b82f6;
+    -fx-effect: dropshadow(gaussian, rgba(59, 130, 246, 0.2), 4, 0, 0, 0);
+}
+
+.dark-mode .download-button {
+    -fx-background-color: #3b82f6;
+    -fx-text-fill: white;
+}
+
+.dark-mode .download-button:hover {
+    -fx-background-color: #2563eb;
+}
+
+.dark-mode .download-button:pressed {
+    -fx-background-color: #1d4ed8;
+}
+
+.dark-mode .download-item {
+    -fx-background-color: #1f2937;
+    -fx-border-color: #374151;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 5, 0, 0, 2);
+}
+
+.dark-mode .download-item-label {
+    -fx-text-fill: #f9fafb;
+}
+
+.dark-mode .download-item-status {
+    -fx-text-fill: #d1d5db;
+}
+
+.dark-mode .download-item-info {
+    -fx-text-fill: #9ca3af;
+}
+
+.dark-mode .download-progress-bar .track {
+    -fx-background-color: #374151;
+}
+
+.dark-mode .download-progress-bar .bar {
+    -fx-background-color: linear-gradient(to right, #3b82f6, #1d4ed8);
+}
+
+.dark-mode .cancel-button {
+    -fx-background-color: #ef4444;
+    -fx-text-fill: white;
+}
+
+.dark-mode .cancel-button:hover {
+    -fx-background-color: #dc2626;
+}
+
+.dark-mode .cancel-button:pressed {
+    -fx-background-color: #b91c1c;
+}
+
+.dark-mode .delete-button {
+    -fx-background-color: #f97316;
+    -fx-text-fill: white;
+}
+
+.dark-mode .delete-button:hover {
+    -fx-background-color: #ea580c;
+}
+
+.dark-mode .delete-button:pressed {
+    -fx-background-color: #c2410c;
+}
+
+.dark-mode .downloads-scroll-pane {
+    -fx-background-color: transparent;
+    -fx-border-color: #374151;
+}
+
+.dark-mode .downloads-scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.dark-mode .theme-toggle-button {
+    -fx-background-color: #4b5563;
+    -fx-text-fill: #e5e7eb;
+}
+
+.dark-mode .theme-toggle-button:hover {
+    -fx-background-color: #374151;
+}
+
+.dark-mode .theme-toggle-button:selected {
+    -fx-background-color: #9ca3af;
+    -fx-text-fill: #1f2937;
+}
+
+/* ===== MODERN COMMON ELEMENTS ===== */
+.header-label {
+    -fx-font-size: 20px;
+    -fx-font-weight: 700;
+    -fx-padding: 5px 0;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.08), 2, 0, 0, 1);
+}
+
+.url-text-field {
+    -fx-font-size: 14px;
+    -fx-padding: 12px 15px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-border-width: 1.5px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.05), 3, 0, 0, 1);
+    -fx-transition: -fx-border-color 0.2s, -fx-effect 0.2s;
+}
+
+.download-button, .cancel-button, .delete-button {
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-padding: 12px 24px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 3, 0, 0, 1);
+    -fx-transition: -fx-background-color 0.15s;
+}
+
+.theme-toggle-button {
+    -fx-font-size: 13px;
+    -fx-font-weight: 500;
+    -fx-padding: 8px 15px;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-cursor: hand;
+    -fx-transition: -fx-background-color 0.15s;
+}
+
+.download-item {
+    -fx-padding: 18px;
+    -fx-border-width: 1px;
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+    -fx-spacing: 10;
+}
+
+.download-item-label {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+.download-item-status {
+    -fx-font-size: 13px;
+    -fx-font-style: italic;
+}
+
+.download-item-info {
+    -fx-font-size: 12px;
+    -fx-padding: 3px 0 0 0;
+}
+
+.download-progress-bar {
+    -fx-pref-height: 8px;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+}
+
+.download-progress-bar .track {
+    -fx-background-radius: 4px;
+    -fx-padding: 0;
+}
+
+.download-progress-bar .bar {
+    -fx-background-insets: 0;
+    -fx-background-radius: 4px;
+    -fx-padding: 0;
+}
+
+/* Scroll bar styling */
+.scroll-bar {
+    -fx-background-color: transparent;
+    -fx-pref-width: 10px;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #d1d5db;
+    -fx-background-radius: 5px;
+}
+
+.dark-mode .scroll-bar .thumb {
+    -fx-background-color: #4b5563;
+}
+
+.scroll-bar .track {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0 0 0 0;
+}
+
+.scroll-bar .increment-arrow,
+.scroll-bar .decrement-arrow {
+    -fx-shape: "";
+    -fx-padding: 0;
+}
+
+/* Ensures downloads container (VBox) expands properly */
+.downloads-vbox {
+    -fx-alignment: top-center;
+    -fx-fill-width: true;
+}
+
+/* Ensure ScrollPane content fills the available width */
+.downloads-scroll-pane {
+    -fx-background: transparent;
+    -fx-border-width: 1px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-padding: 5px;
+}
+
+/* Additional transitions for smoother interactions */
+.download-button, .cancel-button, .delete-button, .theme-toggle-button, .url-text-field {
+    -fx-transition-duration: 0.15s;
+}
+
+/* Disabled button styles */
+.download-button:disabled, .cancel-button:disabled, .delete-button:disabled {
+    -fx-opacity: 0.6;
+    -fx-cursor: default;
+}
+
+.light-mode .download-button:disabled, .light-mode .cancel-button:disabled, .light-mode .delete-button:disabled {
+    -fx-background-color: #9ca3af;
+}
+
+.dark-mode .download-button:disabled, .dark-mode .cancel-button:disabled, .dark-mode .delete-button:disabled {
+    -fx-background-color: #4b5563;
+}
+
+/* Animation for hovering over download items */
+.download-item:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 15, 0, 0, 3);
+    -fx-translate-y: -1px;
+    -fx-transition: -fx-translate-y 0.2s, -fx-effect 0.2s;
+}
